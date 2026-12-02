@@ -68,13 +68,13 @@ const PropertyDetail = () => {
                             </span>
                         </div>
                         
-                        <h2 className="text-uppercase fw-bold mb-1">{propiedad.titulo}</h2>
+                        <h2 data-cy="detail-title" className="text-uppercase fw-bold mb-1">{propiedad.titulo}</h2>
                         <p className="text-muted small">
                             <FaMapMarkerAlt className="text-danger me-1" />
                             {propiedad.colonia}, {propiedad.ciudad}, {propiedad.estado}
                         </p>
                         
-                        <h3 className="text-dark fw-bold my-3">
+                        <h3 data-cy="detail-price" className="text-dark fw-bold my-3">
                             ${propiedad.precio?.toLocaleString('es-MX')} <small className="text-muted fs-6">MXN</small>
                         </h3>
                         

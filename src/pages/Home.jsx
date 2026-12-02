@@ -112,6 +112,7 @@ const Home = () => {
                                     type="text" 
                                     className="form-control border-start-0 ps-0" 
                                     placeholder="Buscar por zona, título o ciudad..."
+                                    data-cy="search-input"
                                     value={busqueda}
                                     onChange={(e) => setBusqueda(e.target.value)}
                                 />
@@ -129,7 +130,7 @@ const Home = () => {
                         <div className="row">
                             {propiedadesFiltradas.length > 0 ? (
                                 propiedadesFiltradas.map((p) => (
-                                    <div className="col-md-4 mb-4" key={p._id}>
+                                    <div className="col-md-4 mb-4" key={p._id} data-cy="property-card">
                                         <div className="card h-100 shadow-sm border-0 card-hover overflow-hidden">
                                             {/* carrusel */}
                                             <div className="position-relative">
@@ -157,16 +158,16 @@ const Home = () => {
                                                     </div>
                                                 )}
                                                 
-                                                <span className="badge bg-dark position-absolute top-0 end-0 m-3 p-2 shadow-sm" style={{ zIndex: 10 }}>
+                                                <span data-cy="property-price" className="badge bg-dark position-absolute top-0 end-0 m-3 p-2 shadow-sm" style={{ zIndex: 10 }}>
                                                     {p.tipoOperacion || 'VENTA'} ${p.precio?.toLocaleString('es-MX')} MXN
                                                 </span>
                                             </div>
 
                                             <div className="card-body d-flex flex-column">
-                                                <h5 className="card-title text-uppercase fw-bold text-truncate" title={p.titulo}>
+                                                <h5 data-cy="property-title" className="card-title text-uppercase fw-bold text-truncate" title={p.titulo}>
                                                     {p.titulo}
                                                 </h5>
-                                                <p className="text-muted small">
+                                                <p data-cy="property-location" className="text-muted small">
                                                     <FaMapMarkerAlt className="me-1 text-danger" /> 
                                                     {p.colonia}{p.ciudad ? `, ${p.ciudad}` : ''}
                                                 </p>
@@ -182,7 +183,7 @@ const Home = () => {
                                                     </span>
                                                 </div>
 
-                                                <Link to={`/propiedad/${p._id}`} className="btn btn-outline-dark w-100 mt-auto fw-bold">
+                                                <Link to={`/propiedad/${p._id}`} data-cy="property-details-link" className="btn btn-outline-dark w-100 mt-auto fw-bold">
                                                     VER DETALLES
                                                 </Link>
                                             </div>
@@ -190,7 +191,7 @@ const Home = () => {
                                     </div>
                                 ))
                             ) : (
-                                <div className="col-12 text-center py-5">
+                                <div className="col-12 text-center py-5" data-cy="no-results">
                                     <div className="mb-3">
                                         <FaSearch size={50} className="text-muted opacity-25" />
                                     </div>

@@ -82,6 +82,7 @@ const Register = () => {
                     type="text"
                     className="form-control"
                     id="nombre"
+                    data-cy="register-name"
                     name="nombre"
                     value={nombre}
                     placeholder="Escribe tu nombre"
@@ -96,6 +97,7 @@ const Register = () => {
                     type="email"
                     className="form-control"
                     id="email"
+                    data-cy="register-email"
                     name="email"
                     value={email}
                     placeholder="Tu correo electrónico"
@@ -112,6 +114,7 @@ const Register = () => {
                         type="password"
                         className="form-control"
                         id="password"
+                        data-cy="register-password"
                         name="password"
                         value={password}
                         placeholder="Contraseña"
@@ -127,6 +130,7 @@ const Register = () => {
                         type="password"
                         className="form-control"
                         id="password2"
+                        data-cy="register-password2"
                         name="password2"
                         value={password2}
                         placeholder="Repite password"
@@ -138,7 +142,7 @@ const Register = () => {
                 </div>
 
                 <div className="form-group mt-4">
-                  <button type="submit" className="btn btn-dark w-100 py-2 fw-bold shadow-sm">
+                  <button type="submit" data-cy="register-submit" className="btn btn-dark w-100 py-2 fw-bold shadow-sm">
                     CREAR CUENTA
                   </button>
                 </div>

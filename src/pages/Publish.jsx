@@ -120,13 +120,13 @@ const Publish = () => {
                         {/* Título */}
                         <div className="col-12 mb-3">
                             <label className="form-label fw-bold">Título de la publicación (Máx 150 carácteres) *</label>
-                            <input type="text" className="form-control" name="titulo" value={titulo} onChange={onChange} required maxLength="150" />
+                            <input type="text" className="form-control" name="titulo" data-cy="publish-titulo" value={titulo} onChange={onChange} required maxLength="150" />
                         </div>
 
                         {/* Tipo de Propiedad */}
                         <div className="col-md-6 mb-3">
                             <label className="form-label fw-bold">Tipo de Propiedad *</label>
-                            <select className="form-select" name="tipoDePropiedad" value={tipoDePropiedad} onChange={onChange} required>
+                            <select className="form-select" name="tipoDePropiedad" data-cy="publish-tipoDePropiedad" value={tipoDePropiedad} onChange={onChange} required>
                                 <option value="">Selecciona una opción</option>
                                 <option value="Casa">Casa</option>
                                 <option value="Casa en Condominio">Casa en Condominio</option>
@@ -142,13 +142,13 @@ const Publish = () => {
                         {tipoDePropiedad === 'Otro' && (
                             <div className="col-md-6 mb-3">
                                 <label className="form-label fw-bold">Especifica el tipo *</label>
-                                <input type="text" className="form-control" name="otroTipoDePropiedad" value={otroTipoDePropiedad} onChange={onChange} required />
+                                <input type="text" className="form-control" name="otroTipoDePropiedad" data-cy="publish-otroTipoDePropiedad" value={otroTipoDePropiedad} onChange={onChange} required />
                             </div>
                         )}
 
                         <div className="col-md-6 mb-3">
                             <label className="form-label fw-bold">Operación *</label>
-                            <select className="form-select" name="tipoDeOperacion" value={tipoDeOperacion} onChange={onChange} required>
+                            <select className="form-select" name="tipoDeOperacion" data-cy="publish-tipoDeOperacion" value={tipoDeOperacion} onChange={onChange} required>
                                 <option value="Venta">Venta</option>
                                 <option value="Renta">Renta</option>
                             </select>
@@ -156,58 +156,58 @@ const Publish = () => {
 
                         <div className="col-md-6 mb-3">
                             <label className="form-label fw-bold">Precio (MXN) *</label>
-                            <input type="number" className="form-control" name="precio" value={precio} onChange={onChange} required />
+                            <input type="number" className="form-control" name="precio" data-cy="publish-precio" value={precio} onChange={onChange} required />
                         </div>
 
                         {/* Detalles Numéricos */}
                         <div className="col-md-4 col-6 mb-3">
                             <label className="form-label">Recámaras</label>
-                            <input type="number" className="form-control" name="recamaras" value={recamaras} onChange={onChange} min="0" />
+                            <input type="number" className="form-control" name="recamaras" data-cy="publish-recamaras" value={recamaras} onChange={onChange} min="0" />
                         </div>
                         <div className="col-md-4 col-6 mb-3">
                             <label className="form-label">Baños completos</label>
-                            <input type="number" className="form-control" name="banos" value={banos} onChange={onChange} min="0" />
+                            <input type="number" className="form-control" name="banos" data-cy="publish-banos" value={banos} onChange={onChange} min="0" />
                         </div>
                         <div className="col-md-4 col-12 mb-3">
                             <label className="form-label">Medios Baños</label>
-                            <input type="number" className="form-control" name="mediosBanos" value={mediosBanos} onChange={onChange} min="0" />
+                            <input type="number" className="form-control" name="mediosBanos" data-cy="publish-mediosBanos" value={mediosBanos} onChange={onChange} min="0" />
                         </div>
 
                         <div className="col-md-6 mb-3">
                             <label className="form-label">M2 Construcción</label>
-                            <input type="number" className="form-control" name="construccion" value={construccion} onChange={onChange} min="0" />
+                            <input type="number" className="form-control" name="construccion" data-cy="publish-construccion" value={construccion} onChange={onChange} min="0" />
                         </div>
                         <div className="col-md-6 mb-3">
                             <label className="form-label">M2 Terreno</label>
-                            <input type="number" className="form-control" name="terreno" value={terreno} onChange={onChange} min="0" />
+                            <input type="number" className="form-control" name="terreno" data-cy="publish-terreno" value={terreno} onChange={onChange} min="0" />
                         </div>
 
                         {/* Ubicación */}
                         <div className="col-md-4 mb-3">
                             <label className="form-label fw-bold">Estado *</label>
-                            <input type="text" className="form-control" name="estado" value={estado} onChange={onChange} required maxLength="100" />
+                            <input type="text" className="form-control" name="estado" data-cy="publish-estado" value={estado} onChange={onChange} required maxLength="100" />
                         </div>
                         <div className="col-md-4 mb-3">
                             <label className="form-label fw-bold">Ciudad *</label>
-                            <input type="text" className="form-control" name="ciudad" value={ciudad} onChange={onChange} required maxLength="100" />
+                            <input type="text" className="form-control" name="ciudad" data-cy="publish-ciudad" value={ciudad} onChange={onChange} required maxLength="100" />
                         </div>
                         <div className="col-md-4 mb-3">
                             <label className="form-label fw-bold">Colonia *</label>
-                            <input type="text" className="form-control" name="colonia" value={colonia} onChange={onChange} required maxLength="100" />
+                            <input type="text" className="form-control" name="colonia" data-cy="publish-colonia" value={colonia} onChange={onChange} required maxLength="100" />
                         </div>
 
                         <div className="col-12 mb-3">
                             <label className="form-label fw-bold">Descripción (Máx 10,000 carácteres) *</label>
-                            <textarea className="form-control" name="descripcion" rows="5" value={descripcion} onChange={onChange} required maxLength="10000"></textarea>
+                            <textarea className="form-control" name="descripcion" data-cy="publish-descripcion" rows="5" value={descripcion} onChange={onChange} required maxLength="10000"></textarea>
                         </div>
 
                         <div className="col-12 mb-4">
                             <label className="form-label fw-bold">Multimedia (Máx 50 imágenes) *</label>
-                            <input type="file" className="form-control" name="multimedia" multiple accept="image/*" onChange={onFileChange} required />
+                            <input type="file" className="form-control" name="multimedia" data-cy="publish-multimedia" multiple accept="image/*" onChange={onFileChange} required />
                         </div>
                     </div>
 
-                    <button type="submit" className="btn btn-primary w-100 fs-5" disabled={loading}>
+                    <button type="submit" data-cy="publish-submit" className="btn btn-primary w-100 fs-5" disabled={loading}>
                         {loading ? (
                             <><span className="spinner-border spinner-border-sm me-2"></span> Subiendo a Cloudinary...</>
                         ) : 'Publicar Propiedad'}

@@ -74,6 +74,7 @@ const Login = () => {
                     type="email"
                     className="form-control"
                     id="email"
+                    data-cy="login-email"
                     name="email"
                     value={email}
                     placeholder="Tu correo electrónico"
@@ -88,6 +89,7 @@ const Login = () => {
                     type="password"
                     className="form-control"
                     id="password"
+                    data-cy="login-password"
                     name="password"
                     value={password}
                     placeholder="Tu contraseña"
@@ -97,7 +99,7 @@ const Login = () => {
                 </div>
 
                 <div className="form-group">
-                  <button type="submit" className="btn btn-dark w-100 py-2 fw-bold shadow-sm">
+                  <button type="submit" data-cy="login-submit" className="btn btn-dark w-100 py-2 fw-bold shadow-sm">
                     ENTRAR
                   </button>
                 </div>

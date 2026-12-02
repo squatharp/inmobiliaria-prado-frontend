@@ -3,5 +3,5 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/inmobiliaria-prado-frontend/', // <--- AGREGA ESTA LÍNEA EXACTAMENTE ASÍ
+  base: '/',
 })

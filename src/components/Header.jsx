@@ -58,12 +58,12 @@ const Header = () => {
                             {user ? (
                                 <>
                                     <li className="nav-item">
-                                        <Link className="nav-link" to="/publicar">
+                                        <Link className="nav-link" to="/publicar" data-cy="nav-publish">
                                             <FaPlus className="me-1" /> Publicar
                                         </Link>
                                     </li>
                                     <li className="nav-item">
-                                        <button className="btn btn-link nav-link" onClick={onLogout}>
+                                        <button className="btn btn-link nav-link" onClick={onLogout} data-cy="nav-logout">
                                             <FaSignOutAlt className="me-1" /> Cerrar Sesión
                                         </button>
                                     </li>
@@ -71,12 +71,12 @@ const Header = () => {
                             ) : (
                                 <>
                                     <li className="nav-item">
-                                        <Link className="nav-link" to="/login">
+                                        <Link className="nav-link" to="/login" data-cy="nav-login">
                                             <FaSignInAlt className="me-1" /> Login
                                         </Link>
                                     </li>
                                     <li className="nav-item">
-                                        <Link className="nav-link" to="/register">
+                                        <Link className="nav-link" to="/register" data-cy="nav-register">
                                             <FaUser className="me-1" /> Register
                                         </Link>
                                     </li>
